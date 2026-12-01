@@ -1,0 +1,8 @@
+# Exclusivamente laboratorio: no es un waiver autorizado por ROP.
+version: v1.25.0
+ignore:
+  'SNYK-JAVA-ORGAPACHELOGGINGLOG4J-2314720':
+    - '*':
+        reason: 'LAB-001 | Excepcion local de prueba, no autorizada por ROP'
+        expires: '2026-12-30T00:00:00.000Z'
+patch: {}

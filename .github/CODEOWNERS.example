@@ -1,0 +1,6 @@
+# Renombrar a CODEOWNERS y sustituir ORGANIZACION y equipos reales.
+# Requiere Ruleset activo y propietarios con permisos de escritura.
+/.snyk @ORGANIZACION/security-team
+/.github/CODEOWNERS @ORGANIZACION/security-team
+/.github/workflows/ @ORGANIZACION/cicd-team
+/scripts/ @ORGANIZACION/cicd-team
