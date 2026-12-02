@@ -9,7 +9,7 @@ ignore:
   'SNYK-UBUNTU2604-CYRUSSASL2-20692213':
     - '*':
         reason: 'LAB-003 | Excepcion Container cyrus-sasl2'
-        expires: '2026-12-30T00:00:00.000Z'
+        expires: '2026-01-01T00:00:00.000Z'
 
   'SNYK-UBUNTU2604-DASH-20338770':
     - '*':
