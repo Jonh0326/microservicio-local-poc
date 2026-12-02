@@ -6,11 +6,6 @@ ignore:
         reason: 'LAB-001 | Excepcion local de prueba, no autorizada por ROP'
         expires: '2026-01-01T00:00:00.000Z'
 
-  'SNYK-JAVA-ORGAPACHELOGGINGLOG4J-2314720':
-    - '*':
-        reason: 'LAB-001 | Excepcion SCA'
-        expires: '2026-12-30T00:00:00.000Z'
-
   'SNYK-UBUNTU2604-CYRUSSASL2-20692213':
     - '*':
         reason: 'LAB-003 | Excepcion Container cyrus-sasl2'
