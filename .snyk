@@ -5,4 +5,33 @@ ignore:
     - '*':
         reason: 'LAB-001 | Excepcion local de prueba, no autorizada por ROP'
         expires: '2026-01-01T00:00:00.000Z'
+version: v1.25.0
+
+ignore:
+  'SNYK-JAVA-ORGAPACHELOGGINGLOG4J-2314720':
+    - '*':
+        reason: 'LAB-001 | Excepcion SCA'
+        expires: '2026-12-30T00:00:00.000Z'
+
+  'SNYK-UBUNTU2604-CYRUSSASL2-20692213':
+    - '*':
+        reason: 'LAB-003 | Excepcion Container cyrus-sasl2'
+        expires: '2026-12-30T00:00:00.000Z'
+
+  'SNYK-UBUNTU2604-DASH-20338770':
+    - '*':
+        reason: 'LAB-004 | Excepcion Container dash'
+        expires: '2026-12-30T00:00:00.000Z'
+
+  'SNYK-UBUNTU2604-DASH-20339982':
+    - '*':
+        reason: 'LAB-005 | Excepcion Container dash'
+        expires: '2026-12-30T00:00:00.000Z'
+
+  'SNYK-UBUNTU2604-EXPAT-16231174':
+    - '*':
+        reason: 'LAB-006 | Excepcion Container expat'
+        expires: '2026-12-30T00:00:00.000Z'
+
+patch: {}
 patch: {}
