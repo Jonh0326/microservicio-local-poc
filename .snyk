@@ -5,7 +5,7 @@ ignore:
     - '*':
         reason: 'LAB-001 | Excepcion local de prueba, no autorizada por ROP'
         expires: '2026-01-01T00:00:00.000Z'
-ignore:
+
   'SNYK-JAVA-ORGAPACHELOGGINGLOG4J-2314720':
     - '*':
         reason: 'LAB-001 | Excepcion SCA'
@@ -31,5 +31,4 @@ ignore:
         reason: 'LAB-006 | Excepcion Container expat'
         expires: '2026-12-30T00:00:00.000Z'
 
-patch: {}
 patch: {}
